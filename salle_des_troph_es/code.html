@@ -171,25 +171,24 @@ input,select,textarea{background:rgba(7,12,25,.82)!important;border:1px solid rg
 @media(orientation:landscape) and (max-height:520px){aside{max-height:100vh;overflow-y:auto}header{position:relative!important}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 </style>
 <style id="apprendrebien-motion-premium-v1">
-:root{--ab-motion-ease:cubic-bezier(.19,1,.22,1);--ab-motion-reveal:680ms;--ab-motion-glow:rgba(139,92,246,.22)}
+:root{--ab-motion-ease:cubic-bezier(.2,.8,.2,1);--ab-motion-reveal:620ms;--ab-motion-glow:rgba(139,92,246,.2)}
 html{scroll-behavior:smooth}
-@media(hover:hover) and (prefers-reduced-motion:no-preference){article,.card{transition:transform 420ms var(--ab-motion-ease),border-color 300ms ease,box-shadow 420ms ease}article:hover,.card:hover{transform:translate3d(0,-4px,0);border-color:rgba(34,211,238,.42)!important;box-shadow:0 22px 52px rgba(0,0,0,.34),0 0 24px var(--ab-motion-glow)}button:hover,[role=button]:hover,a[class*="bg-"]:hover{transform:translate3d(0,-2px,0);filter:brightness(1.08)}}
-button,[role=button],a[class*="bg-"]{transition:transform 240ms var(--ab-motion-ease),box-shadow 260ms ease,filter 260ms ease}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){article,.card{transition:transform 300ms var(--ab-motion-ease),border-color 240ms ease,box-shadow 300ms ease}article:hover,.card:hover{transform:translate3d(0,-4px,0);border-color:rgba(34,211,238,.38)!important;box-shadow:0 16px 38px rgba(0,0,0,.28),0 0 20px var(--ab-motion-glow)}article:hover [data-lucide],.card:hover [data-lucide]{transform:translate3d(0,-2px,0) scale(1.06)}button:hover,[role=button]:hover,a[class*="bg-"]:hover{transform:translate3d(0,-2px,0);filter:brightness(1.07);box-shadow:0 8px 24px rgba(139,92,246,.2)}}
+button,[role=button],a[class*="bg-"]{transition:transform 220ms var(--ab-motion-ease),box-shadow 240ms ease,filter 240ms ease}
 button:active,[role=button]:active,a[class*="bg-"]:active{transform:scale(.985)}
-#top>section:first-child{isolation:isolate}
-#top>section:first-child>img{transform:scale(1.025);animation:ab-hero-drift 30s ease-in-out infinite alternate;will-change:transform}
-#top>section:first-child article{animation:ab-hud-float 9s ease-in-out infinite}
-#top>section:first-child h1{animation:ab-hero-title 850ms var(--ab-motion-ease) both}
-#top>section:first-child p{animation:ab-hero-copy 780ms 100ms var(--ab-motion-ease) both}
-.ab-reveal{opacity:0;transform:translate3d(0,18px,0);filter:blur(3px);transition:opacity var(--ab-motion-reveal) var(--ab-motion-ease),transform var(--ab-motion-reveal) var(--ab-motion-ease),filter var(--ab-motion-reveal) var(--ab-motion-ease);transition-delay:var(--ab-reveal-delay,0ms);will-change:opacity,transform}
+[data-lucide]{transition:transform 260ms var(--ab-motion-ease)}
+main>section:first-child h1{animation:ab-hero-enter 720ms var(--ab-motion-ease) both}
+main>section:first-child p{animation:ab-hero-enter 720ms 90ms var(--ab-motion-ease) both}
+main>section:first-child a{animation:ab-hero-enter 680ms 170ms var(--ab-motion-ease) both}
+main>section:first-child article{animation:ab-card-enter 760ms 180ms var(--ab-motion-ease) both}
+main>section:first-child [role="progressbar"]>div{transform:scaleX(0);transform-origin:left center;animation:ab-xp-fill 950ms 520ms var(--ab-motion-ease) forwards}
+.ab-reveal{opacity:0;transform:translate3d(0,16px,0);filter:blur(2px);transition:opacity var(--ab-motion-reveal) var(--ab-motion-ease),transform var(--ab-motion-reveal) var(--ab-motion-ease),filter var(--ab-motion-reveal) var(--ab-motion-ease);transition-delay:var(--ab-reveal-delay,0ms);will-change:opacity,transform}
 .ab-reveal.ab-visible{opacity:1;transform:translate3d(0,0,0);filter:blur(0);will-change:auto}
-.ab-motion-ready .ab-reveal{backface-visibility:hidden}
-@keyframes ab-hero-drift{from{transform:scale(1.025) translate3d(0,0,0)}to{transform:scale(1.055) translate3d(-.35%,.2%,0)}}
-@keyframes ab-hud-float{0%,100%{transform:translate3d(0,0,0)}50%{transform:translate3d(0,-5px,0)}}
-@keyframes ab-hero-title{from{opacity:0;transform:translate3d(0,16px,0);filter:blur(4px)}to{opacity:1;transform:translate3d(0,0,0);filter:blur(0)}}
-@keyframes ab-hero-copy{from{opacity:0;transform:translate3d(0,12px,0)}to{opacity:1;transform:translate3d(0,0,0)}}
-@media(max-width:767px){#top>section:first-child>img{animation:none!important;transform:none!important}#top>section:first-child article{animation:none!important}.ab-reveal{transform:translate3d(0,12px,0);filter:none}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.ab-reveal{opacity:1!important;transform:none!important;filter:none!important}}
+@keyframes ab-hero-enter{from{opacity:0;transform:translate3d(0,14px,0)}to{opacity:1;transform:translate3d(0,0,0)}}
+@keyframes ab-card-enter{from{opacity:0;transform:translate3d(0,18px,0) scale(.985)}to{opacity:1;transform:translate3d(0,0,0) scale(1)}}
+@keyframes ab-xp-fill{to{transform:scaleX(1)}}
+@media(max-width:767px){main>section:first-child article{animation:ab-card-enter 650ms 120ms var(--ab-motion-ease) both}.ab-reveal{transform:translate3d(0,12px,0);filter:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.ab-reveal{opacity:1!important;transform:none!important;filter:none!important}main>section:first-child [role="progressbar"]>div{transform:none!important}}
 </style>
 </head>
 <body class="bg-dark-surface text-dark-on-surface font-body antialiased">
@@ -271,5 +270,5 @@ button:active,[role=button]:active,a[class*="bg-"]:active{transform:scale(.985)}
   </div>
 
 
-<script id="apprendrebien-motion-engine-v1">(()=>{const boot=()=>{const reduce=window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;if(reduce||!('IntersectionObserver'in window))return;const selectors=['main>section:not(:first-child)','main section h2','main section article','main section .grid>div','main section .grid>a','main section form','main section [data-motion]'];const nodes=[...new Set(selectors.flatMap(s=>Array.from(document.querySelectorAll(s))))].filter(el=>!el.closest('#top>section:first-child')&&!el.classList.contains('ab-reveal'));nodes.forEach(el=>{el.classList.add('ab-reveal');if(el.matches('article,.card')&&el.parentElement){const siblings=Array.from(el.parentElement.children).filter(x=>x.matches('article,.card'));const index=siblings.indexOf(el);el.style.setProperty('--ab-reveal-delay',Math.min(240,Math.max(0,index)*65)+'ms')}});const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('ab-visible');observer.unobserve(entry.target)}}),{threshold:.1,rootMargin:'0px 0px -28px 0px'});nodes.forEach(el=>observer.observe(el));document.documentElement.classList.add('ab-motion-ready')};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot,{once:true});else boot()})();</script>
+<script id="apprendrebien-motion-engine-v1">(()=>{const boot=()=>{const reduce=window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;if(reduce||!('IntersectionObserver'in window))return;const selectors=['main>section:not(:first-child)','main section h2','main section article','main section .grid>div','main section .grid>a','main section form','main section [data-motion]'];const nodes=[...new Set(selectors.flatMap(s=>Array.from(document.querySelectorAll(s))))].filter(el=>!el.closest('main>section:first-child')&&!el.classList.contains('ab-reveal'));nodes.forEach(el=>{el.classList.add('ab-reveal');if(el.matches('article,.card')&&el.parentElement){const siblings=Array.from(el.parentElement.children).filter(x=>x.matches('article,.card'));const index=siblings.indexOf(el);el.style.setProperty('--ab-reveal-delay',Math.min(195,Math.max(0,index)*55)+'ms')}});const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('ab-visible');observer.unobserve(entry.target)}}),{threshold:.1,rootMargin:'0px 0px -24px 0px'});nodes.forEach(el=>observer.observe(el))};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot,{once:true});else boot()})();</script>
 </body></html>
