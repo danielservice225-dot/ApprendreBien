@@ -242,7 +242,7 @@ html{scroll-behavior:smooth}
 }
 button:active,[role=button]:active,a[class*="bg-"]:active{transform:translateY(0) scale(.985)}
 #top>section:first-child{isolation:isolate}
-#top>section:first-child>img{transform:scale(1.025);animation:ab-hero-drift 24s ease-in-out infinite alternate;will-change:transform}
+body::before{animation:ab-background-breathe 30s ease-in-out infinite alternate;will-change:background-position}
 #top>section:first-child article{animation:ab-hud-float 8s ease-in-out infinite}
 #top>section:first-child h1{animation:ab-hero-title 900ms var(--ab-motion-ease) both}
 #top>section:first-child p{animation:ab-hero-copy 850ms 120ms var(--ab-motion-ease) both}
@@ -250,7 +250,7 @@ button:active,[role=button]:active,a[class*="bg-"]:active{transform:translateY(0
 .ab-reveal{opacity:0;transform:translate3d(0,22px,0);filter:blur(4px);transition:opacity var(--ab-motion-reveal) var(--ab-motion-ease),transform var(--ab-motion-reveal) var(--ab-motion-ease),filter var(--ab-motion-reveal) var(--ab-motion-ease);transition-delay:var(--ab-reveal-delay,0ms);will-change:opacity,transform}
 .ab-reveal.ab-visible{opacity:1;transform:translate3d(0,0,0);filter:blur(0);will-change:auto}
 .ab-motion-ready .ab-reveal{backface-visibility:hidden}
-@keyframes ab-hero-drift{from{transform:scale(1.025) translate3d(0,0,0)}to{transform:scale(1.075) translate3d(-.6%,.25%,0)}}
+@keyframes ab-background-breathe{from{background-position:50% 49%}to{background-position:50% 51%}}
 @keyframes ab-hud-float{0%,100%{transform:translate3d(0,0,0)}50%{transform:translate3d(0,-7px,0)}}
 @keyframes ab-hero-title{from{opacity:0;transform:translate3d(0,18px,0);filter:blur(5px)}to{opacity:1;transform:translate3d(0,0,0);filter:blur(0)}}
 @keyframes ab-hero-copy{from{opacity:0;transform:translate3d(0,14px,0)}to{opacity:1;transform:translate3d(0,0,0)}}
@@ -281,8 +281,6 @@ button:active,[role=button]:active,a[class*="bg-"]:active{transform:translateY(0
     </header>
     <main id="top" class="flex-1">
       <section class="relative min-h-[680px] overflow-hidden border-b border-dark-outline-variant">
-        <img
-  src="/assets/stone.png" alt="Senku Ishigami de Dr. Stone" fetchpriority="high" decoding="async" class="absolute inset-0 w-full h-full object-cover object-center opacity-95">
         <div class="absolute inset-0 bg-gradient-to-r from-dark-surface via-dark-surface/85 to-dark-surface/15"></div>
         <div class="absolute inset-0 bg-gradient-to-t from-dark-surface via-transparent to-dark-surface/40"></div>
         <div class="absolute right-4 bottom-4 md:right-8 md:bottom-8 z-20 rounded-xl border border-neon-cyan/70 bg-dark-surface/90 backdrop-blur-md px-4 py-3 shadow-[0_0_28px_rgba(34,211,238,0.28)]">
