@@ -7,121 +7,14 @@
 globalThis.tailwind = globalThis.tailwind || {};
 globalThis.tailwind.config = {
   darkMode: 'class',
-  theme: {
-    extend: {
-      colors: {
-        'neon-violet': '#8B5CF6',
-        'neon-cyan': '#22D3EE',
-        'neon-green': '#22C55E',
-        'neon-amber': '#F59E0B',
-        'neon-pink': '#EC4899',
-        'void-bg': '#0B0F1A',
-        'card-surface': '#121829',
-        'light-surface': '#F6F7FB',
-        'light-on-surface': '#0B0F1A',
-        'light-surface-card': '#FFFFFF',
-        'light-on-surface-card': '#171B27',
-        'light-surface-elevated': '#EEF0FF',
-        'light-on-surface-muted': '#434653',
-        'light-primary': '#6D3BD7',
-        'light-on-primary': '#FFFFFF',
-        'light-primary-container': '#E9DDFF',
-        'light-on-primary-container': '#23005C',
-        'light-secondary': '#006877',
-        'light-on-secondary': '#FFFFFF',
-        'light-secondary-container': '#D4F7FF',
-        'light-on-secondary-container': '#001F25',
-        'light-tertiary': '#B4136D',
-        'light-on-tertiary': '#FFFFFF',
-        'light-success': '#006E2F',
-        'light-on-success': '#FFFFFF',
-        'light-warning': '#855300',
-        'light-on-warning': '#FFFFFF',
-        'light-error': '#BA1A1A',
-        'light-on-error': '#FFFFFF',
-        'light-outline': '#737785',
-        'light-outline-variant': '#DFE2F2',
-        'dark-surface': '#0B0F1A',
-        'dark-on-surface': '#EEF0FF',
-        'dark-surface-card': '#121829',
-        'dark-on-surface-card': '#DFE2F2',
-        'dark-surface-elevated': '#171B27',
-        'dark-on-surface-muted': '#A7ABBA',
-        'dark-primary': '#8B5CF6',
-        'dark-on-primary': '#0B0F1A',
-        'dark-primary-container': '#3C0091',
-        'dark-on-primary-container': '#E9DDFF',
-        'dark-secondary': '#22D3EE',
-        'dark-on-secondary': '#001F25',
-        'dark-secondary-container': '#004E5A',
-        'dark-on-secondary-container': '#A2EEFF',
-        'dark-tertiary': '#EC4899',
-        'dark-on-tertiary': '#3E0022',
-        'dark-success': '#22C55E',
-        'dark-on-success': '#002109',
-        'dark-warning': '#F59E0B',
-        'dark-on-warning': '#2A1700',
-        'dark-error': '#FF5449',
-        'dark-on-error': '#410002',
-        'dark-outline': '#434653',
-        'dark-outline-variant': '#2C303C',
-      },
-      borderRadius: {
-        'sm': '8px',
-        'DEFAULT': '12px',
-        'md': '12px',
-        'lg': '16px',
-        'xl': '24px',
-        'full': '9999px',
-      },
-      spacing: {
-        'gutter-xs': '4px',
-        'gutter-sm': '8px',
-        'gutter-md': '16px',
-        'gutter-lg': '24px',
-        'gutter-xl': '32px',
-        'section': '48px',
-        'page-margin': '20px',
-      },
-      fontFamily: {
-        'display': ['"Orbitron"', 'sans-serif'],
-        'headline': ['"Rajdhani"', 'sans-serif'],
-        'title': ['"Rajdhani"', 'sans-serif'],
-        'body': ['"Inter"', 'sans-serif'],
-        'label': ['"Inter"', 'sans-serif'],
-      },
-      fontSize: {
-        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '800' }],
-        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '800' }],
-        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '700' }],
-        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
-        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0.2px', fontWeight: '700' }],
-        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
-        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
-        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
-        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '700' }],
-        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
-      },
-      transitionDuration: {
-        'state-change': '100ms',
-        'surface-enter': '220ms',
-        'surface-exit': '150ms',
-        'xp-fill': '500ms',
-      },
-      transitionDelay: {
-        'state-change': '0ms',
-        'surface-enter': '0ms',
-        'surface-exit': '0ms',
-        'xp-fill': '50ms',
-      },
-      transitionTimingFunction: {
-        'state-change': 'ease-out',
-        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
-        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
-        'xp-fill': 'cubic-bezier(0.22, 1, 0.36, 1)',
-      },
-    },
-  },
+  theme: { extend: {
+    colors: {'neon-violet':'#8B5CF6','neon-cyan':'#22D3EE','neon-green':'#22C55E','neon-amber':'#F59E0B','neon-pink':'#EC4899','void-bg':'#0B0F1A','card-surface':'#121829','light-surface':'#F6F7FB','light-on-surface':'#0B0F1A','light-surface-card':'#FFFFFF','light-on-surface-card':'#171B27','light-surface-elevated':'#EEF0FF','light-on-surface-muted':'#434653','light-primary':'#6D3BD7','light-on-primary':'#FFFFFF','light-primary-container':'#E9DDFF','light-on-primary-container':'#23005C','light-secondary':'#006877','light-on-secondary':'#FFFFFF','light-secondary-container':'#D4F7FF','light-on-secondary-container':'#001F25','light-tertiary':'#B4136D','light-on-tertiary':'#FFFFFF','light-success':'#006E2F','light-on-success':'#FFFFFF','light-warning':'#855300','light-on-warning':'#FFFFFF','light-error':'#BA1A1A','light-on-error':'#FFFFFF','light-outline':'#737785','light-outline-variant':'#DFE2F2','dark-surface':'#0B0F1A','dark-on-surface':'#EEF0FF','dark-surface-card':'#121829','dark-on-surface-card':'#DFE2F2','dark-surface-elevated':'#171B27','dark-on-surface-muted':'#A7ABBA','dark-primary':'#8B5CF6','dark-on-primary':'#0B0F1A','dark-primary-container':'#3C0091','dark-on-primary-container':'#E9DDFF','dark-secondary':'#22D3EE','dark-on-secondary':'#001F25','dark-secondary-container':'#004E5A','dark-on-secondary-container':'#A2EEFF','dark-tertiary':'#EC4899','dark-on-tertiary':'#3E0022','dark-success':'#22C55E','dark-on-success':'#002109','dark-warning':'#F59E0B','dark-on-warning':'#2A1700','dark-error':'#FF5449','dark-on-error':'#410002','dark-outline':'#434653','dark-outline-variant':'#2C303C'},
+    borderRadius:{sm:'8px',DEFAULT:'12px',md:'12px',lg:'16px',xl:'24px',full:'9999px'},
+    spacing:{'gutter-xs':'4px','gutter-sm':'8px','gutter-md':'16px','gutter-lg':'24px','gutter-xl':'32px',section:'48px','page-margin':'20px'},
+    fontFamily:{display:['"Orbitron"','sans-serif'],headline:['"Rajdhani"','sans-serif'],title:['"Rajdhani"','sans-serif'],body:['"Inter"','sans-serif'],label:['"Inter"','sans-serif']},
+    fontSize:{'display-lg':['48px',{lineHeight:'56px',letterSpacing:'-.5px',fontWeight:'800'}],'display-lg-mobile':['30px',{lineHeight:'36px',letterSpacing:'-.25px',fontWeight:'800'}],'headline-lg':['34px',{lineHeight:'40px',fontWeight:'700'}],'headline-lg-mobile':['24px',{lineHeight:'30px',fontWeight:'700'}],'headline-md':['22px',{lineHeight:'28px',fontWeight:'700'}],'title-md':['18px',{lineHeight:'24px',fontWeight:'600'}],'body-lg':['16px',{lineHeight:'24px'}],'body-md':['14px',{lineHeight:'20px'}],'label-lg':['14px',{lineHeight:'18px',fontWeight:'700'}],'label-sm':['12px',{lineHeight:'16px',fontWeight:'600'}]},
+    transitionDuration:{'state-change':'100ms','surface-enter':'220ms','surface-exit':'150ms','xp-fill':'500ms'},transitionDelay:{'state-change':'0ms','surface-enter':'0ms','surface-exit':'0ms','xp-fill':'50ms'},transitionTimingFunction:{'state-change':'ease-out','surface-enter':'cubic-bezier(0.2,0,0,1)','surface-exit':'cubic-bezier(0.3,0,1,1)','xp-fill':'cubic-bezier(0.22,1,0.36,1)'}
+  }}
 };
 if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 </script>
@@ -129,7 +22,6 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   <script src="https://unpkg.com/lucide@latest"></script>
   <script>document.addEventListener('DOMContentLoaded', () => lucide.createIcons());</script>
 <style id="apprendrebien-responsive-v1">
-/* Responsive foundation: phones, tablets, laptops and wide displays */
 *,*::before,*::after{box-sizing:border-box}
 html{width:100%;max-width:100%;overflow-x:hidden;-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth}
 body{width:100%;max-width:100%;min-width:0;margin:0;overflow-x:hidden}
@@ -140,54 +32,52 @@ button,a{touch-action:manipulation}
 a,button{overflow-wrap:anywhere}
 h1,h2,h3,h4,p,span,label{overflow-wrap:anywhere}
 main,header,footer,section,article,nav,form{min-width:0}
-.grid{min-width:0}
-.grid>*{min-width:0}
-.flex>*{min-width:0}
+.grid,.grid>*,.flex>*{min-width:0}
 pre,code{max-width:100%;overflow-x:auto;white-space:pre-wrap;overflow-wrap:anywhere}
 table{display:block;max-width:100%;overflow-x:auto}
 input,select,textarea{width:100%;min-width:0}
-@media (min-width:641px) and (max-width:1024px){
- .grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
- .max-w-7xl,.max-w-6xl,.max-w-5xl,.max-w-4xl{max-width:100%;padding-left:clamp(1rem,3vw,2rem);padding-right:clamp(1rem,3vw,2rem)}
+@media (min-width:641px) and (max-width:1024px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.max-w-7xl,.max-w-6xl,.max-w-5xl,.max-w-4xl{max-width:100%;padding-left:clamp(1rem,3vw,2rem);padding-right:clamp(1rem,3vw,2rem)}}
+@media (max-width:640px){html{font-size:15px}body{font-size:clamp(14px,3.8vw,16px)}.grid{grid-template-columns:minmax(0,1fr)!important;gap:1rem!important}.max-w-7xl,.max-w-6xl,.max-w-5xl,.max-w-4xl,.max-w-3xl{max-width:100%;padding-left:1rem;padding-right:1rem}header .flex,footer .flex{flex-wrap:wrap}header nav{width:100%;max-width:100%;overflow-x:auto;overscroll-behavior-x:contain}header nav>*{flex:0 0 auto}main{padding-left:0;padding-right:0}section{scroll-margin-top:1rem}article{max-width:100%;padding-left:clamp(.75rem,4vw,1rem);padding-right:clamp(.75rem,4vw,1rem)}h1{font-size:clamp(1.7rem,8vw,2.5rem)!important;line-height:1.12}h2{font-size:clamp(1.35rem,6vw,1.9rem)!important;line-height:1.2}h3{line-height:1.25}button,[role=button]{min-height:44px}input,select,textarea{min-height:44px;font-size:16px}.overflow-x-auto{max-width:100%;overscroll-behavior-x:contain}.min-h-\[680px\]{min-height:560px}footer{padding-bottom:max(1rem,env(safe-area-inset-bottom))}}
+@media (max-width:380px){html{font-size:14px}.px-gutter-lg{padding-left:.75rem;padding-right:.75rem}.gap-gutter-lg{gap:.75rem}button{white-space:normal}}
+@media (orientation:landscape) and (max-height:500px){header{position:relative}.min-h-\[680px\]{min-height:420px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+<style id="apprendrebien-responsive-v2">
+/* Hero artwork and spacing tuned for portrait phones, tablets and wide monitors */
+.min-h-\[1024px\]{min-height:100svh}
+#top>section:first-child{min-height:clamp(620px,82svh,900px);isolation:isolate}
+#top>section:first-child>img{object-position:72% center}
+#top>section:first-child>.bg-gradient-to-r{background:linear-gradient(90deg,rgba(11,15,26,.98) 0%,rgba(11,15,26,.88) 43%,rgba(11,15,26,.28) 100%)}
+#top>section:first-child .max-w-7xl{width:100%}
+@media(min-width:1025px){#top>section:first-child>img{object-position:center}#top>section:first-child .max-w-7xl{padding-top:clamp(4rem,8vh,7rem);padding-bottom:clamp(4rem,8vh,7rem)}}
+@media(min-width:641px) and (max-width:1024px){#top>section:first-child{min-height:760px}#top>section:first-child>img{object-position:74% center}#top>section:first-child .max-w-7xl{padding-top:3.5rem;padding-bottom:3.5rem}}
+@media(max-width:640px){
+ #top>section:first-child{min-height:0;min-height:max(760px,88svh)}
+ #top>section:first-child>img{object-position:78% center;opacity:.72}
+ #top>section:first-child>.bg-gradient-to-r{background:linear-gradient(90deg,rgba(11,15,26,.97) 0%,rgba(11,15,26,.88) 58%,rgba(11,15,26,.54) 100%)}
+ #top>section:first-child>.bg-gradient-to-t{background:linear-gradient(0deg,#0B0F1A 0%,rgba(11,15,26,.18) 46%,rgba(11,15,26,.46) 100%)}
+ #top>section:first-child .max-w-7xl{padding:2.5rem 1.1rem 2rem;gap:2rem}
+ #top>section:first-child .max-w-7xl>div:first-child{gap:1.1rem}
+ #top>section:first-child h1{max-width:13ch;font-size:clamp(2rem,8.5vw,2.7rem)!important;line-height:1.14}
+ #top>section:first-child p{font-size:clamp(1rem,4.1vw,1.15rem);line-height:1.55}
+ #top>section:first-child .max-w-7xl>div:last-child{margin-top:.25rem}
+ #top>section:first-child article{padding:1rem}
+ #top>section:first-child .absolute.right-4{right:.75rem;bottom:.75rem;max-width:calc(100% - 1.5rem)}
+ header>.max-w-7xl{padding-top:.85rem;padding-bottom:.85rem;gap:.75rem}
+ header>.max-w-7xl>a{min-width:0}
+ header>.max-w-7xl>a span{font-size:clamp(.9rem,4.1vw,1.2rem)}
+ header>.max-w-7xl>.flex{gap:.45rem}
+ header>.max-w-7xl>.flex>a{padding:.5rem .65rem;white-space:nowrap}
 }
-@media (max-width:640px){
- html{font-size:15px}
- body{font-size:clamp(14px,3.8vw,16px)}
- .grid{grid-template-columns:minmax(0,1fr)!important;gap:1rem!important}
- .max-w-7xl,.max-w-6xl,.max-w-5xl,.max-w-4xl,.max-w-3xl{max-width:100%;padding-left:1rem;padding-right:1rem}
- header .flex,footer .flex{flex-wrap:wrap}
- header nav{width:100%;max-width:100%;overflow-x:auto;overscroll-behavior-x:contain}
- header nav>*{flex:0 0 auto}
- main{padding-left:0;padding-right:0}
- section{scroll-margin-top:1rem}
- article{max-width:100%;padding-left:clamp(.75rem,4vw,1rem);padding-right:clamp(.75rem,4vw,1rem)}
- h1{font-size:clamp(1.7rem,8vw,2.5rem)!important;line-height:1.12}
- h2{font-size:clamp(1.35rem,6vw,1.9rem)!important;line-height:1.2}
- h3{line-height:1.25}
- button,[role=button]{min-height:44px}
- input,select,textarea{min-height:44px;font-size:16px}
- .overflow-x-auto{max-width:100%;overscroll-behavior-x:contain}
- .min-h-\[680px\]{min-height:560px}
- footer{padding-bottom:max(1rem,env(safe-area-inset-bottom))}
-}
-@media (max-width:380px){
- html{font-size:14px}
- .px-gutter-lg{padding-left:.75rem;padding-right:.75rem}
- .gap-gutter-lg{gap:.75rem}
- button{white-space:normal}
-}
-@media (orientation:landscape) and (max-height:500px){
- header{position:relative}
- .min-h-\[680px\]{min-height:420px}
-}
-@media (prefers-reduced-motion:reduce){
- *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+@media(max-width:380px){
+ #top>section:first-child .max-w-7xl{padding-left:.9rem;padding-right:.9rem}
+ #top>section:first-child h1{font-size:1.9rem!important}
+ header>.max-w-7xl>.flex>a span{font-size:.78rem}
 }
 </style>
 </head>
 <body class="bg-dark-surface text-dark-on-surface font-body antialiased">
   <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
-    <!-- Navigation publique -->
     <header class="sticky top-0 z-30 bg-dark-surface/90 backdrop-blur-md border-b border-dark-outline-variant">
       <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
         <a href="#top" class="flex items-center gap-gutter-sm">
@@ -196,175 +86,47 @@ input,select,textarea{width:100%;min-width:0}
           </div>
           <span data-design-text-token="title-md" class="font-display text-title-md text-dark-on-surface">ApprendreBien</span>
         </a>
-
         <nav aria-label="Navigation marketing" class="hidden md:flex items-center gap-gutter-lg">
           <a href="#features" data-design-text-token="label-lg" class="font-headline text-label-lg text-dark-on-surface-muted hover:text-dark-on-surface">Fonctionnalités</a>
           <a href="#demo" data-design-text-token="label-lg" class="font-headline text-label-lg text-dark-on-surface-muted hover:text-dark-on-surface">Démo</a>
           <a href="#faq" data-design-text-token="label-lg" class="font-headline text-label-lg text-dark-on-surface-muted hover:text-dark-on-surface">FAQ</a>
         </nav>
-
         <div class="flex items-center gap-gutter-sm">
-          <a href="/connexion" class="px-gutter-md py-gutter-xs rounded bg-dark-surface-elevated border border-dark-outline text-dark-on-surface font-headline">
-            <span data-design-text-token="label-lg" class="text-label-lg font-headline">Connexion</span>
-          </a>
-          <a href="/connexion" class="px-gutter-md py-gutter-xs rounded bg-dark-primary text-dark-on-primary font-headline shadow-[0_0_20px_rgba(139,92,246,0.4)]">
-            <span data-design-text-token="label-lg" class="text-label-lg font-headline">Jouer gratuit</span>
-          </a>
+          <a href="/connexion" class="px-gutter-md py-gutter-xs rounded bg-dark-surface-elevated border border-dark-outline text-dark-on-surface font-headline"><span data-design-text-token="label-lg" class="text-label-lg font-headline">Connexion</span></a>
+          <a href="/connexion" class="px-gutter-md py-gutter-xs rounded bg-dark-primary text-dark-on-primary font-headline shadow-[0_0_20px_rgba(139,92,246,0.4)]"><span data-design-text-token="label-lg" class="text-label-lg font-headline">Jouer gratuit</span></a>
         </div>
       </div>
     </header>
-
     <main id="top" class="flex-1">
-      <!-- Hero Gamer Naruto Ultimate HD -->
       <section class="relative min-h-[680px] overflow-hidden border-b border-dark-outline-variant">
         <img src="/assets/hero-gaming.svg" alt="Illustration gaming futuriste originale de l’arène ApprendreBien, générée par IA" fetchpriority="high" decoding="async" class="absolute inset-0 w-full h-full object-cover object-center opacity-95">
         <div class="absolute inset-0 bg-gradient-to-r from-dark-surface via-dark-surface/85 to-dark-surface/15"></div>
         <div class="absolute inset-0 bg-gradient-to-t from-dark-surface via-transparent to-dark-surface/40"></div>
         <div class="absolute right-4 bottom-4 md:right-8 md:bottom-8 z-20 rounded-xl border border-neon-cyan/70 bg-dark-surface/90 backdrop-blur-md px-4 py-3 shadow-[0_0_28px_rgba(34,211,238,0.28)]">
-          <p class="font-display text-xs md:text-sm tracking-wider text-neon-cyan">✦ CONCEPTION ASSISTÉE PAR IA</p>
-          <p class="mt-1 text-xs text-dark-on-surface-muted">Visuels générés par intelligence artificielle</p>
+          <p class="font-display text-xs md:text-sm tracking-wider text-neon-cyan">✦ CONCEPTION ASSISTÉE PAR IA</p><p class="mt-1 text-xs text-dark-on-surface-muted">Visuels générés par intelligence artificielle</p>
         </div>
-
         <div class="relative z-10 max-w-7xl mx-auto px-gutter-lg py-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
           <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
-            <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-dark-primary-container/90 text-dark-on-primary-container border border-neon-violet w-fit backdrop-blur-sm">
-              <i data-lucide="sparkles" class="w-4 h-4" aria-hidden="true"></i>
-              <span data-design-text-token="label-sm" class="text-label-sm">Collège, Lycée &amp; Enseignants</span>
-            </span>
-
-            <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-dark-on-surface text-balance">
-              Révise comme un gamer, réussis comme un champion.
-            </h1>
-
-            <p data-design-text-token="body-lg" class="text-body-lg text-dark-on-surface-muted max-w-prose text-pretty">
-              Fini la procrastination. Transforme chaque devoir en quête, lance un timer Focus, défie tes amis en duel 1v1 et débloque des trophées de Bronze à Diamant.
-            </p>
-
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-dark-primary-container/90 text-dark-on-primary-container border border-neon-violet w-fit backdrop-blur-sm"><i data-lucide="sparkles" class="w-4 h-4" aria-hidden="true"></i><span data-design-text-token="label-sm" class="text-label-sm">Collège, Lycée &amp; Enseignants</span></span>
+            <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-dark-on-surface text-balance">Révise comme un gamer, réussis comme un champion.</h1>
+            <p data-design-text-token="body-lg" class="text-body-lg text-dark-on-surface-muted max-w-prose text-pretty">Fini la procrastination. Transforme chaque devoir en quête, lance un timer Focus, défie tes amis en duel 1v1 et débloque des trophées de Bronze à Diamant.</p>
             <div class="flex flex-wrap items-center gap-gutter-md">
-              <a href="/connexion" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-dark-primary text-dark-on-primary font-headline shadow-[0_0_24px_rgba(139,92,246,0.55)]">
-                <span data-design-text-token="label-lg" class="text-label-lg font-headline">Créer mon profil joueur</span>
-                <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
-              </a>
-              <a href="#demo" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-dark-surface-elevated/90 backdrop-blur-sm border border-dark-outline text-dark-on-surface font-headline">
-                <i data-lucide="play" class="w-4 h-4 text-neon-cyan" aria-hidden="true"></i>
-                <span data-design-text-token="label-lg" class="text-label-lg font-headline">Tester l&#39;arène</span>
-              </a>
+              <a href="/connexion" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-dark-primary text-dark-on-primary font-headline shadow-[0_0_24px_rgba(139,92,246,0.55)]"><span data-design-text-token="label-lg" class="text-label-lg font-headline">Créer mon profil joueur</span><i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i></a>
+              <a href="#demo" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-dark-surface-elevated/90 backdrop-blur-sm border border-dark-outline text-dark-on-surface font-headline"><i data-lucide="play" class="w-4 h-4 text-neon-cyan" aria-hidden="true"></i><span data-design-text-token="label-lg" class="text-label-lg font-headline">Tester l&#39;arène</span></a>
             </div>
           </div>
-
-          <!-- Démo interactive HUD -->
           <div id="demo" class="lg:col-span-5">
             <article class="rounded-lg bg-dark-surface-card/90 backdrop-blur-md border border-neon-cyan/40 p-gutter-lg shadow-[0_20px_56px_rgba(0,0,0,0.65)] flex flex-col gap-gutter-md">
-              <header class="flex items-center justify-between">
-                <div>
-                  <p data-design-text-token="title-md" class="font-headline text-title-md text-dark-on-surface">Chloé_TermS</p>
-                  <p data-design-text-token="label-sm" class="text-label-sm text-neon-cyan">Rang Platine • Saison 12</p>
-                </div>
-                <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-dark-surface-elevated border border-dark-outline-variant text-neon-amber">
-                  <i data-lucide="flame" class="w-4 h-4" aria-hidden="true"></i>
-                  <span data-design-text-token="label-sm" class="text-label-sm tabular-nums">19 jours</span>
-                </span>
-              </header>
-
-              <div class="rounded bg-dark-surface-elevated p-gutter-md flex flex-col gap-gutter-xs">
-                <div class="flex items-center justify-between">
-                  <span data-design-text-token="label-lg" class="font-display text-label-lg text-neon-cyan">NIVEAU 21</span>
-                  <span data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface-muted tabular-nums">4 180 / 4 500 XP</span>
-                </div>
-                <div role="progressbar" aria-label="XP démo" aria-valuemin="0" aria-valuemax="100" aria-valuenow="92" class="w-full h-3 rounded-full bg-dark-surface overflow-hidden">
-                  <div class="h-full w-11/12 rounded-full bg-gradient-to-r from-neon-violet to-neon-cyan"></div>
-                </div>
-              </div>
-
-              <div class="flex flex-col gap-gutter-sm">
-                <div class="flex items-center justify-between p-gutter-sm rounded bg-dark-surface-elevated border border-dark-outline-variant">
-                  <div class="flex items-center gap-gutter-sm">
-                    <i data-lucide="check-circle-2" class="w-5 h-5 text-neon-green" aria-hidden="true"></i>
-                    <span data-design-text-token="body-md" class="text-body-md text-dark-on-surface">Annales Maths — Probabilités</span>
-                  </div>
-                  <span data-design-text-token="label-sm" class="text-label-sm text-neon-green tabular-nums">+150 XP</span>
-                </div>
-                <div class="flex items-center justify-between p-gutter-sm rounded bg-dark-surface-elevated border border-dark-outline-variant">
-                  <div class="flex items-center gap-gutter-sm">
-                    <i data-lucide="swords" class="w-5 h-5 text-neon-cyan" aria-hidden="true"></i>
-                    <span data-design-text-token="body-md" class="text-body-md text-dark-on-surface">Duel 1v1 Physique contre Théo</span>
-                  </div>
-                  <span data-design-text-token="label-sm" class="text-label-sm text-neon-cyan">Victoire</span>
-                </div>
-              </div>
+              <header class="flex items-center justify-between"><div><p data-design-text-token="title-md" class="font-headline text-title-md text-dark-on-surface">Chloé_TermS</p><p data-design-text-token="label-sm" class="text-label-sm text-neon-cyan">Rang Platine • Saison 12</p></div><span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-dark-surface-elevated border border-dark-outline-variant text-neon-amber"><i data-lucide="flame" class="w-4 h-4" aria-hidden="true"></i><span data-design-text-token="label-sm" class="text-label-sm tabular-nums">19 jours</span></span></header>
+              <div class="rounded bg-dark-surface-elevated p-gutter-md flex flex-col gap-gutter-xs"><div class="flex items-center justify-between"><span data-design-text-token="label-lg" class="font-display text-label-lg text-neon-cyan">NIVEAU 21</span><span data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface-muted tabular-nums">4 180 / 4 500 XP</span></div><div role="progressbar" aria-label="XP démo" aria-valuemin="0" aria-valuemax="100" aria-valuenow="92" class="w-full h-3 rounded-full bg-dark-surface overflow-hidden"><div class="h-full w-11/12 rounded-full bg-gradient-to-r from-neon-violet to-neon-cyan"></div></div></div>
+              <div class="flex flex-col gap-gutter-sm"><div class="flex items-center justify-between p-gutter-sm rounded bg-dark-surface-elevated border border-dark-outline-variant"><div class="flex items-center gap-gutter-sm"><i data-lucide="check-circle-2" class="w-5 h-5 text-neon-green" aria-hidden="true"></i><span data-design-text-token="body-md" class="text-body-md text-dark-on-surface">Annales Maths — Probabilités</span></div><span data-design-text-token="label-sm" class="text-label-sm text-neon-green tabular-nums">+150 XP</span></div><div class="flex items-center justify-between p-gutter-sm rounded bg-dark-surface-elevated border border-dark-outline-variant"><div class="flex items-center gap-gutter-sm"><i data-lucide="swords" class="w-5 h-5 text-neon-cyan" aria-hidden="true"></i><span data-design-text-token="body-md" class="text-body-md text-dark-on-surface">Duel 1v1 Physique contre Théo</span></div><span data-design-text-token="label-sm" class="text-label-sm text-neon-cyan">Victoire</span></div></div>
             </article>
           </div>
         </div>
       </section>
-
-      <!-- Fonctionnalités clés -->
-      <section id="features" class="max-w-7xl mx-auto px-gutter-lg py-gutter-xl">
-        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface mb-gutter-lg">
-          Tout ton arsenal de révision
-        </h2>
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
-          <article class="rounded-lg bg-dark-surface-card border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
-            <i data-lucide="target" class="w-6 h-6 text-neon-violet" aria-hidden="true"></i>
-            <h3 data-design-text-token="title-md" class="font-headline text-title-md text-dark-on-surface">Quêtes &amp; Planning</h3>
-            <p data-design-text-token="body-md" class="text-body-md text-dark-on-surface-muted">Organise tes devoirs par priorité et gagne de l&#39;XP à chaque objectif validé.</p>
-          </article>
-          <article class="rounded-lg bg-dark-surface-card border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
-            <i data-lucide="timer" class="w-6 h-6 text-neon-cyan" aria-hidden="true"></i>
-            <h3 data-design-text-token="title-md" class="font-headline text-title-md text-dark-on-surface">Mode Focus</h3>
-            <p data-design-text-token="body-md" class="text-body-md text-dark-on-surface-muted">Sessions Pomodoro persistantes avec suivi du temps réel par matière.</p>
-          </article>
-          <article class="rounded-lg bg-dark-surface-card border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
-            <i data-lucide="swords" class="w-6 h-6 text-neon-pink" aria-hidden="true"></i>
-            <h3 data-design-text-token="title-md" class="font-headline text-title-md text-dark-on-surface">Arène &amp; Duels 1v1</h3>
-            <p data-design-text-token="body-md" class="text-body-md text-dark-on-surface-muted">120+ questions officielles, combos chronométrés et défis en temps réel.</p>
-          </article>
-          <article class="rounded-lg bg-dark-surface-card border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
-            <i data-lucide="layers" class="w-6 h-6 text-neon-green" aria-hidden="true"></i>
-            <h3 data-design-text-token="title-md" class="font-headline text-title-md text-dark-on-surface">Flashcards SM-2</h3>
-            <p data-design-text-token="body-md" class="text-body-md text-dark-on-surface-muted">Répétition espacée intelligente pour retenir durablement avant les contrôles.</p>
-          </article>
-        </div>
-      </section>
-
-      <!-- Univers & Personnages Originaux -->
-      <section class="max-w-7xl mx-auto px-gutter-lg py-gutter-xl">
-        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface mb-gutter-lg">
-          Choisis ton univers et ton champion
-        </h2>
-        <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg">
-          <article class="rounded-lg border border-neon-amber/50 bg-dark-surface-card p-gutter-lg flex flex-col gap-gutter-sm">
-            <span data-design-text-token="label-sm" class="text-label-sm text-neon-amber">VOIE DU SHINOBI</span>
-            <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">Kaito, le Ninja Étudiant</h3>
-            <p data-design-text-token="body-md" class="text-body-md text-dark-on-surface-muted">Bandeau étoilé, énergie orange/cyan et Mode Focus Ninja pour enchaîner les rangs jusqu&#39;à Légende.</p>
-          </article>
-
-          <article class="rounded-lg border border-neon-green/50 bg-dark-surface-card p-gutter-lg flex flex-col gap-gutter-sm">
-            <span data-design-text-token="label-sm" class="text-label-sm text-neon-green">ROYAUME DE LA SCIENCE</span>
-            <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">Dr Zéphyr, le Savant Prodige</h3>
-            <p data-design-text-token="body-md" class="text-body-md text-dark-on-surface-muted">Laboratoire néon, arbre de technologies et bonus Eureka ! pour maîtriser chaque matière.</p>
-          </article>
-
-          <article class="rounded-lg border border-neon-pink/50 bg-dark-surface-card p-gutter-lg flex flex-col gap-gutter-sm">
-            <span data-design-text-token="label-sm" class="text-label-sm text-neon-pink">ARÈNE CYBER</span>
-            <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">Nova, la Hackeuse</h3>
-            <p data-design-text-token="body-md" class="text-body-md text-dark-on-surface-muted">Style cyberpunk rose/cyan, Overclock Focus et Brèche Critique sur les Boss de quiz.</p>
-          </article>
-        </div>
-      </section>
+      <section id="features" class="max-w-7xl mx-auto px-gutter-lg py-gutter-xl"><h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface mb-gutter-lg">Tout ton arsenal de révision</h2><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch"><article class="rounded-lg bg-dark-surface-card border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-sm"><i data-lucide="target" class="w-6 h-6 text-neon-violet" aria-hidden="true"></i><h3 data-design-text-token="title-md" class="font-headline text-title-md text-dark-on-surface">Quêtes &amp; Planning</h3><p data-design-text-token="body-md" class="text-body-md text-dark-on-surface-muted">Organise tes devoirs par priorité et gagne de l&#39;XP à chaque objectif validé.</p></article><article class="rounded-lg bg-dark-surface-card border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-sm"><i data-lucide="timer" class="w-6 h-6 text-neon-cyan" aria-hidden="true"></i><h3 data-design-text-token="title-md" class="font-headline text-title-md text-dark-on-surface">Mode Focus</h3><p data-design-text-token="body-md" class="text-body-md text-dark-on-surface-muted">Sessions Pomodoro persistantes avec suivi du temps réel par matière.</p></article><article class="rounded-lg bg-dark-surface-card border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-sm"><i data-lucide="swords" class="w-6 h-6 text-neon-pink" aria-hidden="true"></i><h3 data-design-text-token="title-md" class="font-headline text-title-md text-dark-on-surface">Arène &amp; Duels 1v1</h3><p data-design-text-token="body-md" class="text-body-md text-dark-on-surface-muted">120+ questions officielles, combos chronométrés et défis en temps réel.</p></article><article class="rounded-lg bg-dark-surface-card border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-sm"><i data-lucide="layers" class="w-6 h-6 text-neon-green" aria-hidden="true"></i><h3 data-design-text-token="title-md" class="font-headline text-title-md text-dark-on-surface">Flashcards SM-2</h3><p data-design-text-token="body-md" class="text-body-md text-dark-on-surface-muted">Répétition espacée intelligente pour retenir durablement avant les contrôles.</p></article></div></section>
+      <section class="max-w-7xl mx-auto px-gutter-lg py-gutter-xl"><h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface mb-gutter-lg">Choisis ton univers et ton champion</h2><div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg"><article class="rounded-lg border border-neon-amber/50 bg-dark-surface-card p-gutter-lg flex flex-col gap-gutter-sm"><span data-design-text-token="label-sm" class="text-label-sm text-neon-amber">VOIE DU SHINOBI</span><h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">Kaito, le Ninja Étudiant</h3><p data-design-text-token="body-md" class="text-body-md text-dark-on-surface-muted">Bandeau étoilé, énergie orange/cyan et Mode Focus Ninja pour enchaîner les rangs jusqu&#39;à Légende.</p></article><article class="rounded-lg border border-neon-green/50 bg-dark-surface-card p-gutter-lg flex flex-col gap-gutter-sm"><span data-design-text-token="label-sm" class="text-label-sm text-neon-green">ROYAUME DE LA SCIENCE</span><h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">Dr Zéphyr, le Savant Prodige</h3><p data-design-text-token="body-md" class="text-body-md text-dark-on-surface-muted">Laboratoire néon, arbre de technologies et bonus Eureka ! pour maîtriser chaque matière.</p></article><article class="rounded-lg border border-neon-pink/50 bg-dark-surface-card p-gutter-lg flex flex-col gap-gutter-sm"><span data-design-text-token="label-sm" class="text-label-sm text-neon-pink">ARÈNE CYBER</span><h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">Nova, la Hackeuse</h3><p data-design-text-token="body-md" class="text-body-md text-dark-on-surface-muted">Style cyberpunk rose/cyan, Overclock Focus et Brèche Critique sur les Boss de quiz.</p></article></div></section>
     </main>
-
-    <!-- Footer légal -->
-    <footer class="border-t border-dark-outline-variant bg-dark-surface-card px-gutter-lg py-gutter-lg">
-      <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
-        <span data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface-muted">© 2026 ApprendreBien — Tous droits réservés · Site conçu avec l’aide de l’IA</span>
-        <div class="flex flex-wrap items-center gap-gutter-md">
-          <a href="/mentions-legales" data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface-muted hover:text-dark-on-surface">Mentions légales</a>
-          <a href="/confidentialite" data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface-muted hover:text-dark-on-surface">Confidentialité (RGPD)</a>
-          <a href="/conditions" data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface-muted hover:text-dark-on-surface">Conditions d&#39;utilisation</a>
-        </div>
-      </div>
-    </footer>
+    <footer class="border-t border-dark-outline-variant bg-dark-surface-card px-gutter-lg py-gutter-lg"><div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-gutter-md"><span data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface-muted">© 2026 ApprendreBien — Tous droits réservés · Site conçu avec l’aide de l’IA</span><div class="flex flex-wrap items-center gap-gutter-md"><a href="/mentions-legales" data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface-muted hover:text-dark-on-surface">Mentions légales</a><a href="/confidentialite" data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface-muted hover:text-dark-on-surface">Confidentialité (RGPD)</a><a href="/conditions" data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface-muted hover:text-dark-on-surface">Conditions d&#39;utilisation</a></div></div></footer>
   </div>
-
-
 </body></html>
