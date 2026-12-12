@@ -184,6 +184,42 @@ input,select,textarea{width:100%;min-width:0}
  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
 </style>
+<style id="apprendrebien-gaming-global-v1">
+:root{color-scheme:dark;--ab-bg:#080c18;--ab-panel:rgba(17,24,42,.88);--ab-panel-2:#151d32;--ab-line:rgba(139,92,246,.28);--ab-violet:#9b6cff;--ab-cyan:#22d3ee;--ab-muted:#aab4ca;--ab-text:#f3f5ff;--ab-glow:0 0 26px rgba(139,92,246,.18)}
+html{scroll-padding-top:5rem;scrollbar-color:#554080 #090d19}
+body{background-color:var(--ab-bg);background-image:radial-gradient(ellipse at 12% 8%,rgba(91,53,170,.16),transparent 36%),radial-gradient(ellipse at 92% 24%,rgba(15,155,190,.10),transparent 32%),linear-gradient(rgba(255,255,255,.018) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.018) 1px,transparent 1px);background-size:auto,auto,42px 42px,42px 42px;color:var(--ab-text)}
+::selection{background:rgba(139,92,246,.42);color:#fff}
+h1,h2,h3,h4{letter-spacing:-.025em;text-wrap:balance}
+h1{line-height:1.08}
+p{line-height:1.65}
+a{transition:color .18s ease,border-color .18s ease,background-color .18s ease,transform .18s ease}
+a:hover{color:#c8b4ff}
+button,[role=button],input[type=submit]{transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease,filter .18s ease}
+button:hover,[role=button]:hover,input[type=submit]:hover{filter:brightness(1.1)}
+button:active,[role=button]:active{transform:translateY(1px) scale(.99)}
+:focus-visible{outline:2px solid var(--ab-cyan)!important;outline-offset:3px}
+header,nav[aria-label],aside{border-color:var(--ab-line)!important}
+header{backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+article,.card,[class*="rounded"][class*="border"],[class*="shadow"]{border-color:rgba(139,92,246,.22)}
+article,.card{background-color:var(--ab-panel);box-shadow:0 12px 34px rgba(0,0,0,.18);backdrop-filter:blur(10px)}
+article:hover,.card:hover{border-color:rgba(34,211,238,.42);box-shadow:var(--ab-glow)}
+button,[role=button],a[class*="bg-"]{border-radius:12px}
+button[class*="bg-"],[role=button][class*="bg-"],a[class*="bg-dark-primary"],a[class*="bg-neon-violet"]{box-shadow:0 5px 22px rgba(139,92,246,.22)}
+input,select,textarea{background:rgba(8,13,27,.78)!important;border:1px solid rgba(139,156,190,.28)!important;border-radius:11px!important;color:var(--ab-text)!important}
+input::placeholder,textarea::placeholder{color:#8994ac!important}
+input:focus,select:focus,textarea:focus{border-color:var(--ab-cyan)!important;box-shadow:0 0 0 3px rgba(34,211,238,.12)!important}
+table{border-collapse:separate;border-spacing:0}
+th{color:#c9b8ff}
+hr{border-color:rgba(139,92,246,.2)}
+img{max-width:100%;height:auto}
+@media(hover:hover){article:hover,.card:hover{transform:translateY(-2px)}}
+@media(min-width:1440px){body{font-size:16px}main{width:100%}}
+@media(min-width:768px) and (max-width:1100px){.container,.max-w-7xl,.max-w-6xl,.max-w-5xl,.max-w-4xl{max-width:100%;padding-left:clamp(18px,3vw,36px);padding-right:clamp(18px,3vw,36px)}}
+@media(max-width:767px){html{font-size:15px}body{font-size:15px}h1{font-size:clamp(1.75rem,7vw,2.55rem)!important;line-height:1.12}h2{font-size:clamp(1.35rem,5.5vw,1.9rem)!important;line-height:1.2}main{min-width:0;width:100%}header{max-width:100%;}header>div{gap:10px!important;flex-wrap:wrap}nav{max-width:100%;overflow-x:auto;overscroll-behavior-x:contain}button,[role=button],input[type=submit]{min-height:44px}input,select,textarea{min-height:44px;font-size:16px!important}article,.card{border-radius:15px}table{display:block;max-width:100%;overflow-x:auto}pre,code{max-width:100%;overflow-x:auto}.grid{min-width:0}.flex{min-width:0}}
+@media(max-width:420px){html{font-size:14px}.max-w-7xl,.max-w-6xl,.max-w-5xl,.max-w-4xl,.max-w-3xl{padding-left:12px!important;padding-right:12px!important}article,.card{padding:clamp(12px,4vw,18px)}button,a[role=button]{white-space:normal;overflow-wrap:anywhere}}
+@media(orientation:landscape) and (max-height:520px){header{position:relative!important}main{min-height:0}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+</style>
 </head>
 <body class="bg-dark-surface text-dark-on-surface font-body antialiased">
   <main class="min-h-[1024px] flex flex-col items-center justify-center p-gutter-lg lg:p-gutter-xl" data-stitch-vh="min-h-[1024px]===min-h-screen">
