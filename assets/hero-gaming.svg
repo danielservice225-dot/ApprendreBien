@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-labelledby="title desc">
+<title id="title">Arène gaming futuriste ApprendreBien</title>
+<desc id="desc">Illustration originale d'un champion étudiant dans une arène futuriste aux néons cyan et violet.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080d1c"/><stop offset=".52" stop-color="#171044"/><stop offset="1" stop-color="#071c31"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#20d9ff" stop-opacity=".75"/><stop offset=".45" stop-color="#6b3dff" stop-opacity=".22"/><stop offset="1" stop-color="#07101e" stop-opacity="0"/></radialGradient>
+ <linearGradient id="armor" x2=".9" y2="1"><stop stop-color="#b9f7ff"/><stop offset=".22" stop-color="#5368a7"/><stop offset=".62" stop-color="#18234a"/><stop offset="1" stop-color="#080d20"/></linearGradient>
+ <linearGradient id="cape" x2="1" y2="1"><stop stop-color="#9b5cff"/><stop offset=".5" stop-color="#25216a"/><stop offset="1" stop-color="#07182b"/></linearGradient>
+ <linearGradient id="cyan"><stop stop-color="#e2ffff"/><stop offset=".35" stop-color="#27dfff"/><stop offset="1" stop-color="#3971ff"/></linearGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="32"/></filter>
+ <filter id="shine"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="grid" width="72" height="72" patternUnits="userSpaceOnUse"><path d="M72 0H0V72" fill="none" stroke="#67dfff" stroke-opacity=".13" stroke-width="1"/></pattern>
+</defs>
+<rect width="1920" height="1080" fill="url(#bg)"/><rect width="1920" height="1080" fill="url(#grid)"/>
+<ellipse cx="1430" cy="470" rx="680" ry="600" fill="url(#glow)"/>
+<g opacity=".48" fill="none" stroke="#31dfff"><path d="M920 980 1450 90 1900 980" stroke-width="3"/><path d="M1050 980 1450 270 1770 980" stroke-width="2"/><path d="M1190 980 1450 440 1640 980" stroke-width="2"/></g>
+<g opacity=".4" fill="#132d55"><path d="M1000 700h90V430h90v270h65V330h90v370h60V500h90v200h70V390h100v310h100v280H1000z"/></g>
+<g stroke="#31dfff" stroke-width="3" opacity=".55"><path d="M1120 460h80m-40-40v80M1660 330h110m-55-55v110M1290 210h55m-27-27v55"/></g>
+<!-- energy rings -->
+<g transform="translate(1450 540)" fill="none" stroke="#30dfff" filter="url(#shine)"><ellipse rx="360" ry="115" transform="rotate(-24)" stroke-width="3" opacity=".6"/><ellipse rx="430" ry="145" transform="rotate(-24)" stroke-width="2" opacity=".32"/><ellipse rx="290" ry="95" transform="rotate(28)" stroke="#a66aff" stroke-width="4" opacity=".55"/></g>
+<!-- original futuristic student champion -->
+<g transform="translate(1390 210)">
+ <path d="M-220 700Q-350 470-210 270L-70 200 80 205Q240 340 310 700L230 820H-280Z" fill="url(#cape)" stroke="#a77bff" stroke-width="5"/>
+ <path d="M-190 700Q-130 430-60 300L30 320Q110 480 150 760Z" fill="#101c3e" stroke="#32dfff" stroke-width="5"/>
+ <path d="M-150 320Q-80 250 0 255Q100 260 150 350L115 520Q70 610-10 620Q-110 600-150 500Z" fill="url(#armor)" stroke="#b9f7ff" stroke-width="5"/>
+ <path d="M-132 365Q-60 300 12 325L-10 390-100 430Z" fill="#081326" stroke="#31dfff" stroke-width="4"/>
+ <path d="M20 325Q95 315 132 390L62 430 8 390Z" fill="#081326" stroke="#31dfff" stroke-width="4"/>
+ <path d="M-115 450Q-10 490 112 440L85 535Q-5 590-90 530Z" fill="#10182f" stroke="#9d75ff" stroke-width="5"/>
+ <!-- head and hair -->
+ <path d="M-130 265Q-165 150-90 78L-20 30 65 55Q150 110 120 245L65 335-65 330Z" fill="#101b36" stroke="#b8faff" stroke-width="5"/>
+ <path d="M-135 180-220 105-155 112-205 30-105 92-115 0-40 85 5-35 28 75 112 5 75 112 175 70 115 165Z" fill="#172c58" stroke="#37dfff" stroke-width="6" stroke-linejoin="round"/>
+ <path d="M-95 220Q-35 185 35 218" fill="none" stroke="#a7f8ff" stroke-width="12" stroke-linecap="round"/>
+ <path d="M-85 235 0 250 75 225" fill="none" stroke="#36e7ff" stroke-width="7" filter="url(#shine)"/>
+ <path d="M-85 280Q-10 315 70 275" fill="none" stroke="#080d1b" stroke-width="18"/>
+ <!-- shoulder guards -->
+ <path d="M-190 390Q-280 340-300 430L-245 525-140 485Z" fill="url(#armor)" stroke="#42e8ff" stroke-width="6"/>
+ <path d="M145 385Q245 325 285 420L230 530 130 480Z" fill="url(#armor)" stroke="#a77bff" stroke-width="6"/>
+ <path d="M-80 610 0 650 85 605 135 820H-145Z" fill="#10182f" stroke="#35dcff" stroke-width="5"/>
+ <path d="M-35 660 0 710 35 660" fill="none" stroke="#d8ffff" stroke-width="7"/>
+ <!-- energy gauntlet -->
+ <path d="M210 500Q300 470 330 545L290 620 205 600Z" fill="#182b55" stroke="#39e7ff" stroke-width="6"/>
+ <circle cx="265" cy="550" r="34" fill="#26dfff" opacity=".9" filter="url(#shine)"/>
+</g>
+<!-- floating particles -->
+<g fill="#9af8ff" filter="url(#shine)"><circle cx="1120" cy="270" r="5"/><circle cx="1710" cy="210" r="6"/><circle cx="1810" cy="650" r="4"/><circle cx="1080" cy="780" r="4"/><circle cx="1580" cy="120" r="4"/><circle cx="1770" cy="850" r="6"/></g>
+<path d="M0 920Q430 820 800 940T1920 900V1080H0Z" fill="#050a16" opacity=".7"/>
+<path d="M0 940Q430 840 800 960T1920 920" fill="none" stroke="#27dfff" stroke-opacity=".55" stroke-width="3"/>
+</svg>
