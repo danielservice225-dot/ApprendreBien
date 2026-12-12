@@ -169,6 +169,69 @@ header a[href="#top"]>div img{display:block!important;width:100%!important;heigh
 @media(max-width:380px){#top>section:first-child{min-height:max(740px,100svh)!important}}
 </style>
 
+<style id="apprendrebien-logo-and-senku-final-v4">
+/* Logo : image libre, sans cadre carré, légèrement agrandie. */
+header a[href="#top"]>div{
+  width:56px!important;height:56px!important;min-width:56px!important;
+  flex:0 0 56px!important;border:0!important;outline:0!important;
+  border-radius:0!important;box-shadow:none!important;
+  background:transparent!important;padding:0!important;overflow:visible!important;
+}
+header a[href="#top"]>div img{
+  width:100%!important;height:100%!important;max-width:none!important;
+  object-fit:contain!important;object-position:center!important;padding:0!important;
+  border:0!important;border-radius:0!important;filter:drop-shadow(0 0 9px rgba(34,211,238,.28));
+}
+/* Senku reste un visuel d'arrière-plan global, derrière les sections du site. */
+body{position:relative!important;background-color:#080c18!important;background-image:none!important;isolation:isolate}
+body::before{
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background-image:linear-gradient(180deg,rgba(7,11,22,.30),rgba(7,11,22,.58)),url("/assets/stone.png");
+  background-repeat:no-repeat;background-position:center center;background-size:cover;
+  opacity:.58;
+}
+main,main>section,footer{background-color:transparent!important}
+#top>section:first-child{
+  min-height:clamp(780px,100svh,1100px)!important;
+  background:transparent!important;overflow:hidden!important;
+}
+#top>section:first-child>img{
+  object-fit:contain!important;object-position:center center!important;
+  background:transparent!important;opacity:1!important;
+}
+#top>section:first-child>.bg-gradient-to-r{
+  background:linear-gradient(90deg,rgba(7,11,22,.78) 0%,rgba(7,11,22,.40) 45%,rgba(7,11,22,.08) 100%)!important;
+}
+#top>section:first-child>.bg-gradient-to-t{
+  background:linear-gradient(0deg,rgba(7,11,22,.58) 0%,rgba(7,11,22,.04) 55%,rgba(7,11,22,.18) 100%)!important;
+}
+@media(max-width:767px){
+  header a[href="#top"]>div{width:52px!important;height:52px!important;min-width:52px!important;flex-basis:52px!important}
+  body::before{
+    background-position:center center!important;
+    background-size:contain!important;
+    opacity:.52!important;
+  }
+  #top>section:first-child{
+    min-height:max(860px,100svh)!important;
+    min-height:max(860px,100dvh)!important;
+  }
+  #top>section:first-child>img{
+    position:absolute!important;inset:0!important;width:100%!important;height:100%!important;
+    object-fit:contain!important;object-position:center center!important;
+  }
+  #top>section:first-child>.bg-gradient-to-r{
+    background:linear-gradient(180deg,rgba(7,11,22,.48),rgba(7,11,22,.18) 48%,rgba(7,11,22,.62))!important;
+  }
+  #top>section:first-child>.bg-gradient-to-t{
+    background:linear-gradient(0deg,rgba(7,11,22,.58),rgba(7,11,22,.02) 60%,rgba(7,11,22,.12))!important;
+  }
+  #top>section:first-child>.max-w-7xl{padding-top:2rem!important;padding-bottom:2rem!important}
+}
+@media(max-width:380px){
+  header a[href="#top"]>div{width:48px!important;height:48px!important;min-width:48px!important;flex-basis:48px!important}
+}
+</style>
 </head>
 <body class="bg-dark-surface text-dark-on-surface font-body antialiased">
   <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
