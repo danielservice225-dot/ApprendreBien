@@ -5,6 +5,7 @@ on:
     paths:
       - ".github/workflows/extract-apprendrebien.yml"
       - "stitch_plateforme_gamifi_e_apprendrebien.zip"
+      - ".github/workflows/trigger-extract.txt"
   workflow_dispatch:
 
 permissions:
@@ -16,16 +17,12 @@ jobs:
     steps:
       - name: Recuperer le depot
         uses: actions/checkout@v4
-        with:
-          persist-credentials: true
-
       - name: Extraire l'archive
         run: |
           mkdir -p /tmp/apprendrebien
           unzip -o stitch_plateforme_gamifi_e_apprendrebien.zip -d /tmp/apprendrebien
           cp -R /tmp/apprendrebien/stitch_plateforme_gamifi_e_apprendrebien/. .
           rm -rf /tmp/apprendrebien
-
       - name: Enregistrer les fichiers extraits
         run: |
           git config user.name "github-actions[bot]"
