@@ -220,6 +220,33 @@ img{max-width:100%;height:auto}
 @media(orientation:landscape) and (max-height:520px){header{position:relative!important}main{min-height:0}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 </style>
+<style id="apprendrebien-esports-ui-v2">
+:root{color-scheme:dark;--game-bg:#070b16;--game-panel:#10182a;--game-border:rgba(130,151,194,.20);--game-purple:#8b5cf6;--game-cyan:#22d3ee;--game-white:#f4f6ff;--game-muted:#a5b0c7;--game-shadow:0 18px 48px rgba(0,0,0,.34)}
+html{background:var(--game-bg);scroll-behavior:smooth}
+body{background-color:var(--game-bg)!important;background-image:radial-gradient(ellipse at 15% 0%,rgba(124,58,237,.20),transparent 34%),radial-gradient(ellipse at 95% 18%,rgba(6,182,212,.12),transparent 30%),linear-gradient(rgba(255,255,255,.022) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.022) 1px,transparent 1px)!important;background-size:auto,auto,36px 36px,36px 36px!important;color:var(--game-white)}
+h1,h2,h3{font-family:'Orbitron','Rajdhani',sans-serif!important;letter-spacing:-.035em;text-wrap:balance}h1{line-height:1.12!important;text-shadow:0 4px 28px rgba(139,92,246,.18)}h2{line-height:1.2!important}p{line-height:1.65}
+header{background:rgba(8,13,27,.88)!important;border-color:var(--game-border)!important;box-shadow:0 8px 30px rgba(0,0,0,.18);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+aside{background:linear-gradient(180deg,rgba(17,25,44,.98),rgba(8,13,26,.98))!important;border-color:var(--game-border)!important}
+nav a{border:1px solid transparent;transition:all .2s ease}nav a:hover{background:linear-gradient(100deg,rgba(139,92,246,.18),rgba(34,211,238,.07))!important;border-color:rgba(139,92,246,.28);color:#fff!important;transform:translateX(2px)}
+article,.card{position:relative;background:linear-gradient(145deg,rgba(23,34,58,.94),rgba(12,19,34,.96))!important;border:1px solid var(--game-border)!important;border-radius:18px!important;box-shadow:var(--game-shadow);backdrop-filter:blur(12px)}
+article:before,.card:before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(135deg,rgba(139,92,246,.08),transparent 42%,rgba(34,211,238,.035))}article>* ,.card>*{position:relative}
+@media(hover:hover){article:hover,.card:hover{border-color:rgba(34,211,238,.42)!important;box-shadow:0 20px 55px rgba(0,0,0,.42),0 0 26px rgba(34,211,238,.08);transform:translateY(-3px)}}
+button,[role=button],input[type=submit],a[class*="bg-dark-primary"],a[class*="bg-neon-violet"]{position:relative;isolation:isolate;border:1px solid rgba(196,181,253,.28)!important;border-radius:12px!important;font-family:'Rajdhani','Inter',sans-serif!important;font-weight:700!important;letter-spacing:.025em;transition:transform .18s ease,filter .18s ease,box-shadow .18s ease,border-color .18s ease!important}
+button[class*="bg-dark-primary"],a[class*="bg-dark-primary"],input[type=submit]{background:linear-gradient(110deg,#7041d8,#9b5cf6 58%,#7542d8)!important;color:#fff!important;box-shadow:0 8px 24px rgba(124,58,237,.28),inset 0 1px rgba(255,255,255,.18)!important}
+button[class*="bg-dark-surface-elevated"],a[class*="bg-dark-surface-elevated"],button[class*="bg-dark-surface-card"],a[class*="bg-dark-surface-card"]{background:linear-gradient(135deg,#1a2740,#111a2d)!important;color:#eaf1ff!important;border-color:rgba(34,211,238,.24)!important}
+button:hover,[role=button]:hover,input[type=submit]:hover,a[class*="bg-dark-primary"]:hover{filter:brightness(1.14);box-shadow:0 10px 30px rgba(124,58,237,.36),0 0 18px rgba(34,211,238,.12)!important;transform:translateY(-2px)}button:active,[role=button]:active{transform:translateY(0) scale(.985)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--game-cyan)!important;outline-offset:3px}
+input,select,textarea{background:rgba(7,12,25,.82)!important;border:1px solid rgba(133,151,188,.28)!important;border-radius:11px!important;color:var(--game-white)!important;min-height:44px}input::placeholder,textarea::placeholder{color:#8794ad!important}input:focus,select:focus,textarea:focus{border-color:var(--game-cyan)!important;box-shadow:0 0 0 3px rgba(34,211,238,.12)!important}
+[class*="border-neon-violet"],[class*="border-neon-cyan"]{border-color:rgba(139,92,246,.42)!important}
+img{max-width:100%;height:auto}table{border-collapse:separate;border-spacing:0;border-radius:12px;overflow:hidden}th{background:rgba(139,92,246,.12);color:#d9ccff}td,th{padding:.75rem;border-bottom:1px solid var(--game-border)}footer{background:rgba(10,15,28,.92)!important;border-color:var(--game-border)!important}
+#top>section:first-child{isolation:isolate}#top>section:first-child>img{filter:saturate(1.15) contrast(1.06)}
+@media(min-width:1200px){.max-w-7xl{max-width:1320px}}
+@media(min-width:768px) and (max-width:1100px){.max-w-7xl,.max-w-6xl,.max-w-5xl,.max-w-4xl{max-width:100%;padding-left:clamp(18px,3vw,34px);padding-right:clamp(18px,3vw,34px)}}
+@media(max-width:767px){html{font-size:15px}body{font-size:15px}h1{font-size:clamp(1.65rem,7vw,2.45rem)!important}h2{font-size:clamp(1.25rem,5.4vw,1.8rem)!important}header{position:sticky;top:0;z-index:50}header>div{gap:10px!important;flex-wrap:wrap}nav{max-width:100%;overflow-x:auto;overscroll-behavior-x:contain}article,.card{border-radius:15px!important}button,[role=button],input[type=submit]{min-height:44px}input,select,textarea{font-size:16px!important;min-height:46px}table{display:block;max-width:100%;overflow-x:auto}pre,code{max-width:100%;overflow-x:auto}.grid,.flex{min-width:0}main{min-width:0;width:100%}}
+@media(max-width:420px){html{font-size:14px}.max-w-7xl,.max-w-6xl,.max-w-5xl,.max-w-4xl,.max-w-3xl{padding-left:12px!important;padding-right:12px!important}article,.card{padding:clamp(12px,4vw,17px)}button{white-space:normal}}
+@media(orientation:landscape) and (max-height:520px){aside{max-height:100vh;overflow-y:auto}header{position:relative!important}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+</style>
 </head>
 <body class="bg-dark-surface text-dark-on-surface font-body antialiased">
   <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
