@@ -1,0 +1,228 @@
+<!DOCTYPE html><html lang="fr" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arène Quiz — ApprendreBien</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'neon-violet': '#8B5CF6',
+        'neon-cyan': '#22D3EE',
+        'neon-green': '#22C55E',
+        'neon-amber': '#F59E0B',
+        'neon-pink': '#EC4899',
+        'void-bg': '#0B0F1A',
+        'card-surface': '#121829',
+        'light-surface': '#F6F7FB',
+        'light-on-surface': '#0B0F1A',
+        'light-surface-card': '#FFFFFF',
+        'light-on-surface-card': '#171B27',
+        'light-surface-elevated': '#EEF0FF',
+        'light-on-surface-muted': '#434653',
+        'light-primary': '#6D3BD7',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E9DDFF',
+        'light-on-primary-container': '#23005C',
+        'light-secondary': '#006877',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D4F7FF',
+        'light-on-secondary-container': '#001F25',
+        'light-tertiary': '#B4136D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-success': '#006E2F',
+        'light-on-success': '#FFFFFF',
+        'light-warning': '#855300',
+        'light-on-warning': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-outline': '#737785',
+        'light-outline-variant': '#DFE2F2',
+        'dark-surface': '#0B0F1A',
+        'dark-on-surface': '#EEF0FF',
+        'dark-surface-card': '#121829',
+        'dark-on-surface-card': '#DFE2F2',
+        'dark-surface-elevated': '#171B27',
+        'dark-on-surface-muted': '#A7ABBA',
+        'dark-primary': '#8B5CF6',
+        'dark-on-primary': '#0B0F1A',
+        'dark-primary-container': '#3C0091',
+        'dark-on-primary-container': '#E9DDFF',
+        'dark-secondary': '#22D3EE',
+        'dark-on-secondary': '#001F25',
+        'dark-secondary-container': '#004E5A',
+        'dark-on-secondary-container': '#A2EEFF',
+        'dark-tertiary': '#EC4899',
+        'dark-on-tertiary': '#3E0022',
+        'dark-success': '#22C55E',
+        'dark-on-success': '#002109',
+        'dark-warning': '#F59E0B',
+        'dark-on-warning': '#2A1700',
+        'dark-error': '#FF5449',
+        'dark-on-error': '#410002',
+        'dark-outline': '#434653',
+        'dark-outline-variant': '#2C303C',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Orbitron"', 'sans-serif'],
+        'headline': ['"Rajdhani"', 'sans-serif'],
+        'title': ['"Rajdhani"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+        'xp-fill': '500ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+        'xp-fill': '50ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+        'xp-fill': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Orbitron:wght@700;800&amp;family=Rajdhani:wght@600;700&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>document.addEventListener('DOMContentLoaded', () => lucide.createIcons());</script>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <aside aria-label="Navigation principale" class="hidden lg:flex lg:w-64 lg:flex-col bg-dark-surface-card border-r border-dark-outline-variant p-gutter-md justify-between">
+      <div class="flex flex-col gap-gutter-lg">
+        <div class="flex items-center gap-gutter-sm px-gutter-xs">
+          <div class="w-10 h-10 rounded-lg overflow-hidden border border-neon-cyan/60 shadow-[0_0_16px_rgba(34,211,238,0.4)] shrink-0 bg-dark-surface-elevated">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDAtBuWPevTXhzl1YmY1oagMSc_C4v2Gey3fUIXdmmbRY9P8H_oedu0MCl5h182c7DYAU5HzdbeXSX-8I6e-0h_2TDmWj3yOQKFk1h2DjLtJxXOPcSqUq6FpuA7G4cltuC-8SN-6GjbOnxHDOKryH4X8sx6fI9HeHd7Uqx1aIOO-2G3NM1fq9U-zWlaNvjvs-zcC1oULhSiMM9iwC6eDfvCLRdfftlM_Dmid8pWM3X-vZg5ZKbG-RD0c2LZ8Q" alt="Logo Académie ApprendreBien" class="w-full h-full object-cover">
+          </div>
+          <span data-design-text-token="title-md" class="font-display text-title-md text-dark-on-surface">ApprendreBien</span>
+        </div>
+
+        <nav class="flex flex-col gap-gutter-xs">
+          <a href="#dashboard" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-dark-on-surface-muted font-headline">
+            <i data-lucide="layout-dashboard" class="w-5 h-5" aria-hidden="true"></i>
+            <span data-design-text-token="label-lg" class="text-label-lg font-headline">Tableau de bord</span>
+          </a>
+          <a href="#quetes" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-dark-on-surface-muted font-headline">
+            <i data-lucide="target" class="w-5 h-5" aria-hidden="true"></i>
+            <span data-design-text-token="label-lg" class="text-label-lg font-headline">Quêtes</span>
+          </a>
+          <a href="#arene" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-dark-primary text-dark-on-primary font-headline">
+            <i data-lucide="swords" class="w-5 h-5" aria-hidden="true"></i>
+            <span data-design-text-token="label-lg" class="text-label-lg font-headline">Arène Quiz</span>
+          </a>
+          <a href="#focus" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-dark-on-surface-muted font-headline">
+            <i data-lucide="timer" class="w-5 h-5" aria-hidden="true"></i>
+            <span data-design-text-token="label-lg" class="text-label-lg font-headline">Mode Focus</span>
+          </a>
+          <a href="#social" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-dark-on-surface-muted font-headline">
+            <i data-lucide="trophy" class="w-5 h-5" aria-hidden="true"></i>
+            <span data-design-text-token="label-lg" class="text-label-lg font-headline">Classement</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-gutter-sm rounded bg-dark-surface-elevated border border-dark-outline-variant">
+        <span data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface-muted">Rang actuel : Or</span>
+      </div>
+    </aside>
+
+    <main class="flex-1 p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-lg max-w-4xl">
+      <!-- Bannière Senku Dr. STONE Gamer -->
+      <section class="relative overflow-hidden rounded-lg border border-neon-green/40 bg-dark-surface-card p-gutter-lg min-h-36 flex items-center shadow-[0_16px_48px_rgba(0,0,0,0.5)]">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBAntynBUH6dHjLk9bWstHk-MuAQEwSUrRQfiWeXiR8Mv09fGWFOM0E6qAXxXT5eg43wENb3DkGtzHkwlv4QSfVWWEeboFILmOkhCaPOEiusY7yQlkeVN71SsuJ4Q52_uQTa0GaDRKBIdgApe-aK5i6vH4PHU3RM1u23qcmPvfhExH-_bmjOaW1syNkggaeTvtMsMHPdPuFnjzLAsSPVP1VCm_98QfVmVCGXuGxwQzjnK5Jtnt-0YPXSw" alt="Senku Ishigami Dr. STONE Mode Gamer" class="absolute inset-0 w-full h-full object-cover object-[85%_18%] opacity-85">
+        <div class="absolute inset-0 bg-gradient-to-r from-dark-surface via-dark-surface/90 to-dark-surface/30"></div>
+
+        <!-- HUD Quiz -->
+        <header class="relative z-10 w-full flex items-center justify-between gap-gutter-md">
+          <div>
+            <span data-design-text-token="label-sm" class="text-label-sm text-neon-green">ARÈNE DU DR. SENKU • MATHÉMATIQUES • QUESTION 7 / 20</span>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface">
+              Arène Quiz
+            </h1>
+          </div>
+          <div class="flex items-center gap-gutter-sm shrink-0">
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-dark-warning text-dark-on-warning">
+              <span data-design-text-token="label-sm" class="text-label-sm tabular-nums">Combo x4</span>
+            </span>
+            <span class="px-gutter-md py-gutter-xs rounded bg-dark-surface-card/90 border border-neon-cyan text-neon-cyan font-display tabular-nums">
+              <span data-design-text-token="label-lg" class="text-label-lg">14s</span>
+            </span>
+          </div>
+        </header>
+      </section>
+
+      <article class="rounded-lg bg-dark-surface-card border border-dark-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface text-balance">
+          Dans un triangle rectangle, le carré de l&#39;hypoténuse est égal à la somme des carrés des deux autres côtés. Quel est ce théorème ?
+        </h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+          <button type="button" class="p-gutter-md rounded-lg bg-dark-surface-elevated border border-dark-outline text-left hover:border-neon-cyan">
+            <span data-design-text-token="body-lg" class="text-body-lg text-dark-on-surface">A. Théorème de Thalès</span>
+          </button>
+          <button type="button" class="p-gutter-md rounded-lg bg-dark-primary-container border border-neon-violet text-left">
+            <span data-design-text-token="body-lg" class="text-body-lg text-dark-on-primary-container">B. Théorème de Pythagore</span>
+          </button>
+          <button type="button" class="p-gutter-md rounded-lg bg-dark-surface-elevated border border-dark-outline text-left hover:border-neon-cyan">
+            <span data-design-text-token="body-lg" class="text-body-lg text-dark-on-surface">C. Théorème de Gauss</span>
+          </button>
+          <button type="button" class="p-gutter-md rounded-lg bg-dark-surface-elevated border border-dark-outline text-left hover:border-neon-cyan">
+            <span data-design-text-token="body-lg" class="text-body-lg text-dark-on-surface">D. Identité remarquable</span>
+          </button>
+        </div>
+
+        <footer class="flex items-center justify-between pt-gutter-md border-t border-dark-outline-variant">
+          <span data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface-muted">Code quiz : MATH-2026</span>
+          <button type="button" class="px-gutter-lg py-gutter-sm rounded bg-dark-primary text-dark-on-primary font-headline">
+            <span data-design-text-token="label-lg" class="text-label-lg font-headline">Valider la réponse</span>
+          </button>
+        </footer>
+      </article>
+    </main>
+  </div>
+
+
+</body></html>

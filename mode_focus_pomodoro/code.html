@@ -1,0 +1,230 @@
+<!DOCTYPE html><html lang="fr" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mode Focus Pomodoro — ApprendreBien</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'neon-violet': '#8B5CF6',
+        'neon-cyan': '#22D3EE',
+        'neon-green': '#22C55E',
+        'neon-amber': '#F59E0B',
+        'neon-pink': '#EC4899',
+        'void-bg': '#0B0F1A',
+        'card-surface': '#121829',
+        'light-surface': '#F6F7FB',
+        'light-on-surface': '#0B0F1A',
+        'light-surface-card': '#FFFFFF',
+        'light-on-surface-card': '#171B27',
+        'light-surface-elevated': '#EEF0FF',
+        'light-on-surface-muted': '#434653',
+        'light-primary': '#6D3BD7',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E9DDFF',
+        'light-on-primary-container': '#23005C',
+        'light-secondary': '#006877',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D4F7FF',
+        'light-on-secondary-container': '#001F25',
+        'light-tertiary': '#B4136D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-success': '#006E2F',
+        'light-on-success': '#FFFFFF',
+        'light-warning': '#855300',
+        'light-on-warning': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-outline': '#737785',
+        'light-outline-variant': '#DFE2F2',
+        'dark-surface': '#0B0F1A',
+        'dark-on-surface': '#EEF0FF',
+        'dark-surface-card': '#121829',
+        'dark-on-surface-card': '#DFE2F2',
+        'dark-surface-elevated': '#171B27',
+        'dark-on-surface-muted': '#A7ABBA',
+        'dark-primary': '#8B5CF6',
+        'dark-on-primary': '#0B0F1A',
+        'dark-primary-container': '#3C0091',
+        'dark-on-primary-container': '#E9DDFF',
+        'dark-secondary': '#22D3EE',
+        'dark-on-secondary': '#001F25',
+        'dark-secondary-container': '#004E5A',
+        'dark-on-secondary-container': '#A2EEFF',
+        'dark-tertiary': '#EC4899',
+        'dark-on-tertiary': '#3E0022',
+        'dark-success': '#22C55E',
+        'dark-on-success': '#002109',
+        'dark-warning': '#F59E0B',
+        'dark-on-warning': '#2A1700',
+        'dark-error': '#FF5449',
+        'dark-on-error': '#410002',
+        'dark-outline': '#434653',
+        'dark-outline-variant': '#2C303C',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Orbitron"', 'sans-serif'],
+        'headline': ['"Rajdhani"', 'sans-serif'],
+        'title': ['"Rajdhani"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+        'xp-fill': '500ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+        'xp-fill': '50ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+        'xp-fill': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Orbitron:wght@700;800&amp;family=Rajdhani:wght@600;700&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>document.addEventListener('DOMContentLoaded', () => lucide.createIcons());</script>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <aside aria-label="Navigation principale" class="hidden lg:flex lg:w-64 lg:flex-col bg-dark-surface-card border-r border-dark-outline-variant p-gutter-md justify-between">
+      <div class="flex flex-col gap-gutter-lg">
+        <div class="flex items-center gap-gutter-sm px-gutter-xs">
+          <div class="w-9 h-9 rounded bg-dark-primary text-dark-on-primary flex items-center justify-center">
+            <i data-lucide="gamepad-2" class="w-5 h-5" aria-hidden="true"></i>
+          </div>
+          <span data-design-text-token="title-md" class="font-display text-title-md text-dark-on-surface">ApprendreBien</span>
+        </div>
+
+        <nav class="flex flex-col gap-gutter-xs">
+          <a href="#dashboard" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-dark-on-surface-muted hover:text-dark-on-surface font-headline">
+            <i data-lucide="layout-dashboard" class="w-5 h-5" aria-hidden="true"></i>
+            <span data-design-text-token="label-lg" class="text-label-lg font-headline">Tableau de bord</span>
+          </a>
+          <a href="#quetes" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-dark-on-surface-muted hover:text-dark-on-surface font-headline">
+            <i data-lucide="target" class="w-5 h-5" aria-hidden="true"></i>
+            <span data-design-text-token="label-lg" class="text-label-lg font-headline">Quêtes</span>
+          </a>
+          <a href="#arene" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-dark-on-surface-muted hover:text-dark-on-surface font-headline">
+            <i data-lucide="swords" class="w-5 h-5" aria-hidden="true"></i>
+            <span data-design-text-token="label-lg" class="text-label-lg font-headline">Arène Quiz</span>
+          </a>
+          <a href="#focus" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-dark-primary text-dark-on-primary font-headline">
+            <i data-lucide="timer" class="w-5 h-5" aria-hidden="true"></i>
+            <span data-design-text-token="label-lg" class="text-label-lg font-headline">Mode Focus</span>
+          </a>
+          <a href="#social" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-dark-on-surface-muted hover:text-dark-on-surface font-headline">
+            <i data-lucide="trophy" class="w-5 h-5" aria-hidden="true"></i>
+            <span data-design-text-token="label-lg" class="text-label-lg font-headline">Classement</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-gutter-sm rounded bg-dark-surface-elevated border border-dark-outline-variant">
+        <span data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface-muted">Rang actuel : Or</span>
+      </div>
+    </aside>
+
+    <main class="flex-1 p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-lg max-w-5xl">
+      <header>
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface">
+          Mode Focus Pomodoro
+        </h1>
+        <p data-design-text-token="body-md" class="text-body-md text-dark-on-surface-muted">
+          Reste concentré sans distraction. Chaque session validée est sauvegardée en base et rapporte +50 XP.
+        </p>
+      </header>
+
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+        <article class="lg:col-span-7 rounded-lg bg-dark-surface-card border border-neon-cyan/50 p-gutter-xl shadow-[0_0_32px_rgba(34,211,238,0.15)] flex flex-col items-center gap-gutter-lg">
+          <div class="flex items-center gap-gutter-sm">
+            <button type="button" class="px-gutter-md py-gutter-xs rounded bg-dark-secondary text-dark-on-secondary font-headline">
+              <span data-design-text-token="label-lg" class="text-label-lg font-headline">Pomodoro 25m</span>
+            </button>
+            <button type="button" class="px-gutter-md py-gutter-xs rounded bg-dark-surface-elevated text-dark-on-surface-muted border border-dark-outline-variant font-headline">
+              <span data-design-text-token="label-lg" class="text-label-lg font-headline">Deep Work 50m</span>
+            </button>
+          </div>
+
+          <div class="w-56 h-56 rounded-full border-4 border-neon-cyan bg-dark-surface-elevated flex flex-col items-center justify-center shadow-[0_0_32px_rgba(34,211,238,0.25)]">
+            <span data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-dark-on-surface tabular-nums">25:00</span>
+            <span data-design-text-token="label-sm" class="text-label-sm text-neon-cyan">Mathématiques</span>
+          </div>
+
+          <div class="flex items-center gap-gutter-md">
+            <button type="button" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-dark-primary text-dark-on-primary font-headline shadow-[0_0_20px_rgba(139,92,246,0.4)]">
+              <i data-lucide="play" class="w-4 h-4" aria-hidden="true"></i>
+              <span data-design-text-token="label-lg" class="text-label-lg font-headline">Démarrer la session</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="lg:col-span-5 rounded-lg bg-dark-surface-card border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">Historique récent</h2>
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between p-gutter-sm rounded bg-dark-surface-elevated">
+              <div>
+                <p data-design-text-token="title-md" class="font-headline text-title-md text-dark-on-surface">Physique-Chimie</p>
+                <p data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface-muted">25 min • Aujourd&#39;hui</p>
+              </div>
+              <span data-design-text-token="label-sm" class="text-label-sm text-neon-green tabular-nums">+50 XP</span>
+            </div>
+            <div class="flex items-center justify-between p-gutter-sm rounded bg-dark-surface-elevated">
+              <div>
+                <p data-design-text-token="title-md" class="font-headline text-title-md text-dark-on-surface">Histoire-Géo</p>
+                <p data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface-muted">50 min • Hier</p>
+              </div>
+              <span data-design-text-token="label-sm" class="text-label-sm text-neon-green tabular-nums">+100 XP</span>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+
+</body></html>
