@@ -1,0 +1,39 @@
+name: Extraire les fichiers ApprendreBien
+
+on:
+  push:
+    paths:
+      - ".github/workflows/extract-apprendrebien.yml"
+      - "stitch_plateforme_gamifi_e_apprendrebien.zip"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Recuperer le depot
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Extraire l'archive
+        run: |
+          mkdir -p /tmp/apprendrebien
+          unzip -o stitch_plateforme_gamifi_e_apprendrebien.zip -d /tmp/apprendrebien
+          cp -R /tmp/apprendrebien/stitch_plateforme_gamifi_e_apprendrebien/. .
+          rm -rf /tmp/apprendrebien
+
+      - name: Enregistrer les fichiers extraits
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          if git diff --cached --quiet; then
+            echo "Aucun changement a enregistrer."
+          else
+            git commit -m "Extraire les fichiers de la plateforme ApprendreBien"
+            git push
+          fi
